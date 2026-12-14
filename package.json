@@ -1,0 +1,16 @@
+{
+  "name": "afterbot-1899",
+  "version": "1.0.0",
+  "description": "Bot Discord du serveur RP Red Dead After Story 1899",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
