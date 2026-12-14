@@ -11,6 +11,10 @@ if errorlevel 1 (
   exit /b
 )
 
+rem Windows enleve parfois le point au telechargement : env -> .env
+if not exist .env if exist env ren env .env
+if not exist .env if exist env.txt ren env.txt .env
+
 if not exist .env (
   echo Le fichier .env manque dans ce dossier. Ajoute-le puis relance.
   pause
