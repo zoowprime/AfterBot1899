@@ -6,6 +6,7 @@ const { ensurePanel, handleTicketInteraction } = require('./tickets/tickets');
 const { logEmbed, brandEmbed } = require('./utils/embeds');
 const { sendLog } = require('./utils/logger');
 const registerLogs = require('./events/logs');
+const registerOral = require('./events/oral');
 
 const client = new Client({
   intents: [
@@ -91,6 +92,7 @@ client.on(Events.InteractionCreate, async (interaction) => {
 });
 
 registerLogs(client);
+registerOral(client);
 
 process.on('unhandledRejection', (err) => console.error('[bot] Promesse rejetée :', err));
 

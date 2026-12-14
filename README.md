@@ -29,6 +29,13 @@ Au démarrage, le bot enregistre ses commandes sur le serveur et envoie le panel
 L'accès aux commandes se règle dans **Paramètres du serveur > Intégrations > AfterBot 1899**.
 Le bot refuse toujours de sanctionner un membre de rang égal ou supérieur à celui du staff.
 
+## Parcours d'arrivée
+
+- À l'arrivée sur le serveur, le joueur reçoit le rôle **arrivant**.
+- S'il entre dans un des vocaux d'oral (`ORAL_VOICE_CHANNEL_IDS`) avec le rôle arrivant : arrivant retiré, **oral en cours** ajouté.
+- Quand il quitte ces vocaux : oral en cours retiré, arrivant rendu (sauf s'il a déjà le rôle whitelist).
+- Le rôle du bot doit être au-dessus de ces rôles.
+
 ## Tickets
 
 - Panel avec menu de 8 motifs, chaque motif a son propre formulaire.

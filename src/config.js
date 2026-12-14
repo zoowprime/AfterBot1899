@@ -57,6 +57,7 @@ module.exports = {
 
   logChannelId: env.LOG_CHANNEL_ID,
   whitelistChannelId: env.WHITELIST_CHANNEL_ID,
+  oralVoiceChannelIds: (env.ORAL_VOICE_CHANNEL_IDS || '').split(',').map((id) => id.trim()).filter(Boolean),
 
   tickets: {
     panelChannelId: env.TICKET_PANEL_CHANNEL_ID,
